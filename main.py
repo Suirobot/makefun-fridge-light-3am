@@ -10,6 +10,7 @@ LINE = (
 
 
 def main():
+    """Write the one-liner exactly as judged, no trailing newline."""
     out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out, exist_ok=True)
     with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as f:
