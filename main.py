@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "3 a.m.: he's eating your labeled birthday lasagna straight from "
-    "the foil, whispering 'just leveling it,' and at breakfast he'll "
-    "blame the cat—dead since June."
+    "3 a.m., my light on him: Mom's labeled lasagna straight from the "
+    "foil—'just leveling it'; at breakfast he'll blame the cat, dead "
+    "since June, his usual alibi."
 )
 
 
